@@ -1,4 +1,4 @@
-### How to Create a KHR Extension
+### How to Create an Extension
 1. Craft the new extension document
    * Use one of the published extensions as a template [EGL Registry](https://www.khronos.org/registry/EGL/)
    * Include the standard fields:

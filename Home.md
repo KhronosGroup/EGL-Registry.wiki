@@ -25,7 +25,7 @@
    * Give the branch a descriptive "Branch name" that is indicative of the extension - such as the extension Name.
    * Create from "master" branch
    * click Create branch
-3. Make the modifications ad described in the README.md
+3. Make the modifications as described in the README.md
    * go to "Extensions" folder and click "Upload Files"; you can edit or upload
    * Add commit message for change and commit
 4. Create a **Pull Request** to merge your branch back to master

@@ -20,17 +20,17 @@
 2. Create branch
    * Go to [KhronosGroup/EGL-Registry code](https://github.com/KhronosGroup/EGL-Registry)
    * Click "Fork" to make a clone to your own repository space.
-   * Create a working branch for your extension spec in your repo; however, on the merge-back step, merge back to the EGL-Registry/master repo
-   * Click button "Branch:Master" and then create a new branch name
+   * Create a working branch for your extension spec in your repo; however, on the merge-back step, merge back to the EGL-Registry/main repo
+   * Click button "Branch:main" and then create a new branch name
    * Give the branch a descriptive "Branch name" that is indicative of the extension - such as the extension Name.
-   * Create from "master" branch
+   * Create from "main" branch
    * click Create branch
 3. Make the modifications as described in the README.md
    * go to "Extensions" folder and click "Upload Files"; you can edit or upload
    * Add commit message for change and commit
-4. Create a **Pull Request** to merge your branch back to master
+4. Create a **Pull Request** to merge your branch back to main
    * Click "Pull Request"
-   * Select source branch - your created branch; and Target branch - KhronosGroup/EGL-Registry master
+   * Select source branch - your created branch; and Target branch - KhronosGroup/EGL-Registry main
    * Fill in the "Description". If this extension is the result of a issue, please add the issue number to the PR description
    * Add reviewer "oddhack Jon Leech"
    * Click "Create pull request" - it now goes to Jon for review
